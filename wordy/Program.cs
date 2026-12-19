@@ -15,8 +15,10 @@
             if (args.Length > 1)
             {
                 if (!int.TryParse(args[1], out words))
+                {
                     Console.WriteLine("\nFailed: Tried to parse the 2nd argument (words to find) but failed. Exiting.");
-                return;
+                    return;
+                }
             }
             else
             {
