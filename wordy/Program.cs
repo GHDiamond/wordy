@@ -48,10 +48,10 @@
             int count = 0;
             foreach (var word in dictionary)
             {
-                if (!(count <= words))
+                if (count > words)
                     break;
-                if (word.Contains(pattern))
-                    Console.WriteLine(word);
+                if (word.ToLower().Contains(pattern.ToLower()))
+                    Console.WriteLine(word); count++;
             }
             Console.WriteLine($"\n{count}/{words}/{dictionary.Length}");
         }
