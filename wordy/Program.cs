@@ -21,10 +21,15 @@
             {
                 while (!int.TryParse(Console.ReadLine()!, out words))
                 {
-                    Console.WriteLine("\nInvalid number.");
+                    Console.WriteLine("Invalid number.");
                     Console.Write("Words to find: ");
                 }
             }
+
+            Console.Write("\nPattern: ");
+            string pattern = args.Length > 2
+                ? args[2]
+                : Console.ReadLine()!;
         }
     }
 }
