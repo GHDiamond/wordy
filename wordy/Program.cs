@@ -53,7 +53,10 @@
                 if (count > words)
                     break;
                 if (word.ToLower().Contains(pattern.ToLower()))
-                    Console.WriteLine(word); count++;
+                {
+                    Console.WriteLine(word); 
+                    count++;
+                }
             }
             Console.WriteLine($"\n{count}/{words}/{dictionary.Length}");
         }
