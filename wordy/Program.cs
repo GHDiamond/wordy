@@ -36,12 +36,24 @@
             try
             {
                 dictionary = File.ReadAllLines(path);
+                Console.WriteLine($"\n{dictionary.Length} total words found.");
             }
             catch (Exception)
             {
                 Console.WriteLine($"\nFailed reading file: {path}. Make sure you have enterred the correct directory, make sure you have access to the file, and try again.");
                 return;
             }
+
+            Console.WriteLine("\nFinding matches...");
+            int count = 0;
+            foreach (var word in dictionary)
+            {
+                if (!(count <= words))
+                    break;
+                if (word.Contains(pattern))
+                    Console.WriteLine(word);
+            }
+            Console.WriteLine($"\n{count}/{words}/{dictionary.Length}");
         }
     }
 }
