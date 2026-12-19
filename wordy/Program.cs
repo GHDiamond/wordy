@@ -4,6 +4,7 @@
     {
         public static void Main(string[] args)
         {
+            Console.WriteLine("wordy");
             Console.Write("Dictionary PATH: ");
             string path = args.Length > 0
                 ? args[0]
@@ -30,6 +31,17 @@
             string pattern = args.Length > 2
                 ? args[2]
                 : Console.ReadLine()!;
+
+            string[] dictionary; 
+            try
+            {
+                dictionary = File.ReadAllLines(path);
+            }
+            catch (Exception)
+            {
+                Console.WriteLine($"\nFailed reading file: {path}. Make sure you have enterred the correct directory, make sure you have access to the file, and try again.");
+                return;
+            }
         }
     }
 }
