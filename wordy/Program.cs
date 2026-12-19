@@ -5,8 +5,8 @@
         public static void Main(string[] args)
         {
             Console.Write("PATH: ");
-            string path = args.Length > 0 
-                ? args[0] 
+            string path = args.Length > 0
+                ? args[0]
                 : Console.ReadLine()!;
         }
     }
