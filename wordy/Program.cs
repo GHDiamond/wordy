@@ -2,9 +2,12 @@
 {
     public class Program
     {
-        public void Main(string[] args)
+        public static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.Write("PATH: ");
+            string path = args.Length > 0 
+                ? args[0] 
+                : Console.ReadLine()!;
         }
     }
 }
